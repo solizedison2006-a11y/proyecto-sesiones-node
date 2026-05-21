@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h2>Mi Sistema</h2>
+
+        <ul>
+            <li>Inicio</li>
+            <li>Usuarios</li>
+            <li>Configuración</li>
+        </ul>
+
+        <a href="/logout" class="logout">Cerrar Sesión</a>
+    </div>
+
+    <div class="content">
+
+        <h1>Bienvenido <%= usuario %></h1>
+
+        <div class="cards">
+
+            <div class="box">
+                <h2>Sesión Activa</h2>
+                <p>Usuario conectado correctamente.</p>
+            </div>
+
+            <div class="box">
+                <h2>Variables de Sesión</h2>
+                <p>Las sesiones permiten almacenar información temporal del usuario.</p>
+            </div>
+
+            <div class="box">
+                <h2>Estado</h2>
+                <p>Sistema funcionando correctamente.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
